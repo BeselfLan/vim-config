@@ -1,0 +1,10 @@
+# Ignore cloned plugins (adjust to match the folder your s:ensure() clones into)
+pack/
+plugged/
+bundle/
+
+# Ignore Vim state/swap files
+.netrwhist
+*.swp
+*.swo
+undo/
